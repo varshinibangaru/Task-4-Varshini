@@ -71,11 +71,4 @@ The project includes three Excel charts:
 
 This project helped analyze customer order information and identify important business trends using Microsoft Excel. The visualizations provide an easy way to understand product performance, monthly revenue changes, and order status distribution.
 
-## Skills Gained
 
-- Microsoft Excel
-- Data Analysis
-- Data Visualization
-- Excel Formulas
-- Business Insights
-- Analytical Thinking
